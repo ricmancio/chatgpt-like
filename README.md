@@ -1,5 +1,25 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Environment Setup
+
+Create a `.env.local` file in the root directory and add your Vercel AI Gateway API key:
+
+```bash
+AI_GATEWAY_API_KEY=your_api_key_here
+```
+
+You can get your API key from the [Vercel AI Gateway](https://vercel.com/docs/ai-gateway).
+
+## AI SDK Devtools
+
+To monitor AI SDK calls during development, run the devtools in a separate terminal:
+
+```bash
+npx @ai-sdk/devtools
+```
+
+Then open [http://localhost:3001](http://localhost:3001) to see the devtools dashboard.
+
 ## Getting Started
 
 First, run the development server:
